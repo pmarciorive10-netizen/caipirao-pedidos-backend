@@ -1,0 +1,1 @@
+{"description":"Tiny orders backend for Caipirão Gostoso (São Miguel do Gostoso/RN) — in-memory order list for the kitchen panel","license":"UNLICENSED","main":"server.js","name":"caipirao-pedidos-backend","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
